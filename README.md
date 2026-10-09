@@ -71,6 +71,12 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.1.24** — 2026-10-09
+  - Settings has been rebuilt from the ground up: a sharper, cleaner look with crisp edges, and every option sorted into clear sections - General, Wall, Connections, Screens, this PC's Remote Desktop and Live Share, and help.
+  - New settings you can change yourself: the desktop size and colour depth each screen is drawn at, sound quality and whether new screens start with sound on, clipboard and printer sharing, where Windows shortcut keys go while you control a screen, and the reconnect rules - automatic reconnect on or off, how long to wait, when to stop after repeated drops, and how long a connect may take.
+  - When you sign in at a PC that is on the wall, the wall now lets go instead of fighting you for the desktop. That screen shows "In use at the PC" until you click it to reconnect, so nobody gets bounced off and no countdown prompt appears. The old behaviour is a choice under Connections if you prefer it.
+  - Pop-up notes about screens dropping and coming back can now be switched off under General, and the update check lives there too.
+
 **v1.1.23** — 2026-09-26
   - Mainframe now shares a few usage details with KVRNL - which features get used, any errors, its version, and basic facts about the PC such as its Windows version and screen size - so we can see what to fix and improve next. It never sends your screens, their names or addresses, or anything shown on them.
   - You can switch usage details off any time in Settings, General, under Share usage details, and anything still waiting to be sent is deleted when you do. Checking your license keeps working either way.
@@ -93,12 +99,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - A status badge at the top says at a glance whether anything needs you, like a screen being down, Remote Desktop needing a fix or an update waiting. If someone is controlling this PC, a red banner takes over the top with a Take back button, and a waiting update gets its own card with Install.
   - Remote Desktop and Live Share are now quick tiles. The Live Share tile is its own on/off switch and lights up while sharing is on, and both tiles have a copy button for this PC's address or your share code.
   - The panel has smooth rounded corners on Windows 11, and the Mainframe name at the top no longer gets cut off.
-
-**v1.1.19** — 2026-09-25
-  - The icon by the clock now opens a small control panel instead of a bare menu. At a glance it shows whether your screens are live, whether other PCs can reach this one over Remote Desktop, whether Live Share is on and whether anyone is watching or in control, and whether an update is waiting - with the fix, switch or install button right beside each one.
-  - Left-click and right-click on the icon both open the same panel, and it keeps everything the old menu had: open Mainframe, Settings, Report a problem and Quit. Hovering over the icon also shows a one-line status, such as how many of your screens are live.
-  - The panel can be pinned. Drag it by its top to anywhere on your screen, or click its pin, and it stays open right there and on top of other windows - even after Mainframe restarts or updates - until you unpin it or close it with its X.
-  - Opening Mainframe from the tray no longer shrinks a maximized window back to normal size.
 
 Full history → **[kvrnl.io/changelog/mainframe](https://kvrnl.io/changelog/mainframe/)**
 
