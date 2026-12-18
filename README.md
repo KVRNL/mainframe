@@ -71,6 +71,11 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.1.29** — 2026-12-18
+  - Clearer wording in Settings. The system tray option now says plainly that minimizing keeps Mainframe running by the clock, while closing the window quits it, and Start in the tray now explains that it needs the system tray option turned on as well.
+  - The update settings now describe what really happens: each time Mainframe starts it looks for a new version and asks before installing it, and the tray panel shows an Install button when one is waiting.
+  - The Switch to Live Share window now points to the right place on the other PC: Settings, then Live Share, with Reachable on your share code turned on.
+
 **v1.1.28** — 2026-12-17
   - If KVRNL withdraws a licence and asks for Mainframe to be removed from a PC, Mainframe now shows a clear notice saying so and then uninstalls itself with its own uninstaller. It only does this when the KVRNL servers confirm it twice, never because of a connection problem, and it never touches your own files.
   - When that happens, Mainframe also removes its background Remote Desktop repair, after asking for Windows permission, and leaves Remote Desktop itself working as it is. If permission is refused, nothing is removed.
@@ -89,12 +94,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Security update for PCs that Mainframe set up for Remote Desktop on Windows Home: Windows now asks for a valid account and password before it shows the sign-in screen to anyone who connects. The wall already signs in this way, so your screens keep connecting as before.
   - The automatic Remote Desktop repair now runs from its own protected copy of Mainframe that only an administrator can change. The first start after this update asks for permission once to set that up, and from now on the repair is only updated when you approve that prompt or click Fix.
   - New share codes are made in a stronger way. Your current code stays as it is; press New on the Screen Share page if you would like a fresh one.
-
-**v1.1.24** — 2026-10-09
-  - Settings has been rebuilt from the ground up: a sharper, cleaner look with crisp edges, and every option sorted into clear sections - General, Wall, Connections, Screens, this PC's Remote Desktop and Live Share, and help.
-  - New settings you can change yourself: the desktop size and colour depth each screen is drawn at, sound quality and whether new screens start with sound on, clipboard and printer sharing, where Windows shortcut keys go while you control a screen, and the reconnect rules - automatic reconnect on or off, how long to wait, when to stop after repeated drops, and how long a connect may take.
-  - When you sign in at a PC that is on the wall, the wall now lets go instead of fighting you for the desktop. That screen shows "In use at the PC" until you click it to reconnect, so nobody gets bounced off and no countdown prompt appears. The old behaviour is a choice under Connections if you prefer it.
-  - Pop-up notes about screens dropping and coming back can now be switched off under General, and the update check lives there too.
 
 Full history → **[kvrnl.io/changelog/mainframe](https://kvrnl.io/changelog/mainframe/)**
 
