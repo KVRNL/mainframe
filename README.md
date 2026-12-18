@@ -71,6 +71,13 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.1.25** — 2026-12-17
+  - Security update for Live Share: a device you approve is now recognised by a private key that never leaves that device, instead of an ID it simply announces. Devices you have already approved carry over by themselves the first time they connect after updating. A device still on an older Mainframe keeps working for two weeks; after that this PC asks you about it again until it is updated.
+  - The approval prompt now warns you when a device gives the ID of one you approved before but cannot prove it is that device, and names shown in the prompt are cleaned up so they cannot mislead.
+  - Security update for PCs that Mainframe set up for Remote Desktop on Windows Home: Windows now asks for a valid account and password before it shows the sign-in screen to anyone who connects. The wall already signs in this way, so your screens keep connecting as before.
+  - The automatic Remote Desktop repair now runs from its own protected copy of Mainframe that only an administrator can change. The first start after this update asks for permission once to set that up, and from now on the repair is only updated when you approve that prompt or click Fix.
+  - New share codes are made in a stronger way. Your current code stays as it is; press New on the Screen Share page if you would like a fresh one.
+
 **v1.1.24** — 2026-10-09
   - Settings has been rebuilt from the ground up: a sharper, cleaner look with crisp edges, and every option sorted into clear sections - General, Wall, Connections, Screens, this PC's Remote Desktop and Live Share, and help.
   - New settings you can change yourself: the desktop size and colour depth each screen is drawn at, sound quality and whether new screens start with sound on, clipboard and printer sharing, where Windows shortcut keys go while you control a screen, and the reconnect rules - automatic reconnect on or off, how long to wait, when to stop after repeated drops, and how long a connect may take.
@@ -93,12 +100,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Fixed the tray panel closing by itself - and sending an automatic error report - when you rested the pointer on one of its buttons. The button's tip took the keyboard focus as it appeared, and the panel read that as you clicking away.
   - Notifications, tips and the full-screen exit bar no longer pull the keyboard away from what you're doing. A notice popping up while you typed - in a remote session or any other app - could swallow your next keystrokes, and in full screen, moving the pointer near the top edge took the typing away from the remote PC.
   - The "someone is controlling your screen" bar no longer grabs the keyboard when it appears, so the first keys of the person you let in aren't lost, and a pinned tray panel no longer takes the focus when Mainframe starts.
-
-**v1.1.20** — 2026-09-25
-  - The tray panel has been rebuilt. Your screens now show as a row of small cards with a live or down light, anything wrong listed first - click a live one to jump straight into it, or a down one to try it again on the spot.
-  - A status badge at the top says at a glance whether anything needs you, like a screen being down, Remote Desktop needing a fix or an update waiting. If someone is controlling this PC, a red banner takes over the top with a Take back button, and a waiting update gets its own card with Install.
-  - Remote Desktop and Live Share are now quick tiles. The Live Share tile is its own on/off switch and lights up while sharing is on, and both tiles have a copy button for this PC's address or your share code.
-  - The panel has smooth rounded corners on Windows 11, and the Mainframe name at the top no longer gets cut off.
 
 Full history → **[kvrnl.io/changelog/mainframe](https://kvrnl.io/changelog/mainframe/)**
 
