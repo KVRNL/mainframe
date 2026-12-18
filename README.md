@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.1.27** — 2026-12-17
+  - Mainframe now moves the automatic Remote Desktop repair on your PC over to KVRNL's own servers, wherever an older copy of it is still set up, and cleans up anything it left behind. If the repair was set up by an older version, the first start after this update asks for permission once to finish the move.
+  - Remote Desktop setup now works straight away, even without an internet connection, on PCs running a recent Windows 11 update that Mainframe did not have built-in data for yet.
+
 **v1.1.26** — 2026-12-17
   - Mainframe now checks your license, sends problem reports and usage details, and downloads its Remote Desktop setup data through KVRNL's own servers. Nothing changes in how you use it, and your activation stays exactly as it is.
   - The automatic Remote Desktop repair is updated to use the new servers too. The first start after this update may ask for permission once to bring it up to date.
@@ -92,13 +96,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Mainframe now shares a few usage details with KVRNL - which features get used, any errors, its version, and basic facts about the PC such as its Windows version and screen size - so we can see what to fix and improve next. It never sends your screens, their names or addresses, or anything shown on them.
   - You can switch usage details off any time in Settings, General, under Share usage details, and anything still waiting to be sent is deleted when you do. Checking your license keeps working either way.
   - When Mainframe checks your license it now says whether it's just starting or has been running for a while, so a wall left up for days counts as one session instead of a fresh start every six hours.
-
-**v1.1.22** — 2026-09-25
-  - Rebuilt the activation window for anyone who got Mainframe outside the KVRNL website. It explains that Mainframe is free and walks through getting a key step by step - create an account, get Mainframe from the store at no cost, and where your key shows up - with a button for each step and a Paste button for the key.
-  - Every activation problem now says exactly what happened and what to do next - a key already active on another PC, a key for a different app, a typo, a suspended account - with a button that goes straight to the fix.
-  - Fixed Mainframe asking to be activated again whenever the key server had a brief hiccup. Only a real answer about your key counts now; a server problem is treated like being offline, so your activation stays put.
-  - Your activation is now tied to this PC, and working offline stays allowed for up to 14 days after the last successful check. The first time Mainframe starts after this update, it checks your key online once.
-  - If checking your key takes a moment at startup, a small "Checking your license" window shows instead of nothing at all, and opening Mainframe a second time brings its window to the front. Setting up Remote Desktop now also needs Mainframe to be activated, and the automatic repair finds your key even when Windows asks for a different administrator account.
 
 Full history → **[kvrnl.io/changelog/mainframe](https://kvrnl.io/changelog/mainframe/)**
 
