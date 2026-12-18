@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.1.28** — 2026-12-17
+  - If KVRNL withdraws a licence and asks for Mainframe to be removed from a PC, Mainframe now shows a clear notice saying so and then uninstalls itself with its own uninstaller. It only does this when the KVRNL servers confirm it twice, never because of a connection problem, and it never touches your own files.
+  - When that happens, Mainframe also removes its background Remote Desktop repair, after asking for Windows permission, and leaves Remote Desktop itself working as it is. If permission is refused, nothing is removed.
+
 **v1.1.27** — 2026-12-17
   - Mainframe now moves the automatic Remote Desktop repair on your PC over to KVRNL's own servers, wherever an older copy of it is still set up, and cleans up anything it left behind. If the repair was set up by an older version, the first start after this update asks for permission once to finish the move.
   - Remote Desktop setup now works straight away, even without an internet connection, on PCs running a recent Windows 11 update that Mainframe did not have built-in data for yet.
@@ -91,11 +95,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - New settings you can change yourself: the desktop size and colour depth each screen is drawn at, sound quality and whether new screens start with sound on, clipboard and printer sharing, where Windows shortcut keys go while you control a screen, and the reconnect rules - automatic reconnect on or off, how long to wait, when to stop after repeated drops, and how long a connect may take.
   - When you sign in at a PC that is on the wall, the wall now lets go instead of fighting you for the desktop. That screen shows "In use at the PC" until you click it to reconnect, so nobody gets bounced off and no countdown prompt appears. The old behaviour is a choice under Connections if you prefer it.
   - Pop-up notes about screens dropping and coming back can now be switched off under General, and the update check lives there too.
-
-**v1.1.23** — 2026-09-26
-  - Mainframe now shares a few usage details with KVRNL - which features get used, any errors, its version, and basic facts about the PC such as its Windows version and screen size - so we can see what to fix and improve next. It never sends your screens, their names or addresses, or anything shown on them.
-  - You can switch usage details off any time in Settings, General, under Share usage details, and anything still waiting to be sent is deleted when you do. Checking your license keeps working either way.
-  - When Mainframe checks your license it now says whether it's just starting or has been running for a while, so a wall left up for days counts as one session instead of a fresh start every six hours.
 
 Full history → **[kvrnl.io/changelog/mainframe](https://kvrnl.io/changelog/mainframe/)**
 
