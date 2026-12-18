@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.1.26** — 2026-12-17
+  - Mainframe now checks your license, sends problem reports and usage details, and downloads its Remote Desktop setup data through KVRNL's own servers. Nothing changes in how you use it, and your activation stays exactly as it is.
+  - The automatic Remote Desktop repair is updated to use the new servers too. The first start after this update may ask for permission once to bring it up to date.
+
 **v1.1.25** — 2026-12-17
   - Security update for Live Share: a device you approve is now recognised by a private key that never leaves that device, instead of an ID it simply announces. Devices you have already approved carry over by themselves the first time they connect after updating. A device still on an older Mainframe keeps working for two weeks; after that this PC asks you about it again until it is updated.
   - The approval prompt now warns you when a device gives the ID of one you approved before but cannot prove it is that device, and names shown in the prompt are cleaned up so they cannot mislead.
@@ -95,11 +99,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Fixed Mainframe asking to be activated again whenever the key server had a brief hiccup. Only a real answer about your key counts now; a server problem is treated like being offline, so your activation stays put.
   - Your activation is now tied to this PC, and working offline stays allowed for up to 14 days after the last successful check. The first time Mainframe starts after this update, it checks your key online once.
   - If checking your key takes a moment at startup, a small "Checking your license" window shows instead of nothing at all, and opening Mainframe a second time brings its window to the front. Setting up Remote Desktop now also needs Mainframe to be activated, and the automatic repair finds your key even when Windows asks for a different administrator account.
-
-**v1.1.21** — 2026-09-25
-  - Fixed the tray panel closing by itself - and sending an automatic error report - when you rested the pointer on one of its buttons. The button's tip took the keyboard focus as it appeared, and the panel read that as you clicking away.
-  - Notifications, tips and the full-screen exit bar no longer pull the keyboard away from what you're doing. A notice popping up while you typed - in a remote session or any other app - could swallow your next keystrokes, and in full screen, moving the pointer near the top edge took the typing away from the remote PC.
-  - The "someone is controlling your screen" bar no longer grabs the keyboard when it appears, so the first keys of the person you let in aren't lost, and a pinned tray panel no longer takes the focus when Mainframe starts.
 
 Full history → **[kvrnl.io/changelog/mainframe](https://kvrnl.io/changelog/mainframe/)**
 
