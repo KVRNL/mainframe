@@ -71,6 +71,12 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.1.30** — 2026-12-18
+  - Mainframe has a fresh look that matches every KVRNL app: new colours, lettering and icons across the wall, Settings, the tray panel and every window.
+  - Settings has two new sections: Updates, with the latest release notes and a download progress bar, and Account, with your license key and this PC.
+  - New in Settings > General: Start with Windows, off unless you turn it on.
+  - Every question and message now appears in Mainframe's own style instead of a plain white box.
+
 **v1.1.29** — 2026-12-18
   - Clearer wording in Settings. The system tray option now says plainly that minimizing keeps Mainframe running by the clock, while closing the window quits it, and Start in the tray now explains that it needs the system tray option turned on as well.
   - The update settings now describe what really happens: each time Mainframe starts it looks for a new version and asks before installing it, and the tray panel shows an Install button when one is waiting.
@@ -87,13 +93,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 **v1.1.26** — 2026-12-17
   - Mainframe now checks your license, sends problem reports and usage details, and downloads its Remote Desktop setup data through KVRNL's own servers. Nothing changes in how you use it, and your activation stays exactly as it is.
   - The automatic Remote Desktop repair is updated to use the new servers too. The first start after this update may ask for permission once to bring it up to date.
-
-**v1.1.25** — 2026-12-17
-  - Security update for Live Share: a device you approve is now recognised by a private key that never leaves that device, instead of an ID it simply announces. Devices you have already approved carry over by themselves the first time they connect after updating. A device still on an older Mainframe keeps working for two weeks; after that this PC asks you about it again until it is updated.
-  - The approval prompt now warns you when a device gives the ID of one you approved before but cannot prove it is that device, and names shown in the prompt are cleaned up so they cannot mislead.
-  - Security update for PCs that Mainframe set up for Remote Desktop on Windows Home: Windows now asks for a valid account and password before it shows the sign-in screen to anyone who connects. The wall already signs in this way, so your screens keep connecting as before.
-  - The automatic Remote Desktop repair now runs from its own protected copy of Mainframe that only an administrator can change. The first start after this update asks for permission once to set that up, and from now on the repair is only updated when you approve that prompt or click Fix.
-  - New share codes are made in a stronger way. Your current code stays as it is; press New on the Screen Share page if you would like a fresh one.
 
 Full history → **[kvrnl.io/changelog/mainframe](https://kvrnl.io/changelog/mainframe/)**
 
